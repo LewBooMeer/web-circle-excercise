@@ -1,14 +1,11 @@
-import styles from "./SearchField.module.css";
-
-const SearchField = () => {
-  
+const SearchField = ({ value, onChange }) => {
   return (
-    <div className={styles.wrapper}>
-      <input
-        placeholder="Filter dishes..."
-        type="text"     
-      />
-    </div>
+    <input
+      type="text"
+      placeholder="Search for a dish..."
+      value={value}
+      onChange={onChange}
+    />
   );
 };
 
